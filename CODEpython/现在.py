@@ -26,8 +26,8 @@ Debug = 0
 
 # 不同色块的hsv范围
 color_range = {
-    'green': [(35, 40, 40), (77, 255, 255)],
-    'orange': [(0, 80, 80), (15, 255, 255)]
+    'green': [(40, 100, 50), (60, 255, 200)],
+    'orange': [(0, 80, 80), (179, 255, 255)]
 }
 
 
@@ -567,10 +567,11 @@ if __name__ == '__main__':
                                 print('一号码对正完毕，前进对正二号码')
                                 ID += 1
                                 box_go1(1)
+                                box_go1(1)
                                 box_go2(2)
                         else:
                             print("前进")
-                            box_go2(2)
+                            box_go2(1)
                             BoxR_move2(3)
 
                     elif marker[0] == 2:
@@ -591,6 +592,7 @@ if __name__ == '__main__':
                             if result:
                                 print('三号码对正完毕，右侧移对正四号码')
                                 ID += 1
+                                BoxL_turn1(1)
                                 BoxR_move2(1)
                                 BoxR_move1(1)
                                 box_go2(2)
@@ -607,7 +609,8 @@ if __name__ == '__main__':
                                 print('四号码对正完毕，左移对正五号码')
                                 ID += 1
                                 box_go1(1)
-                                BoxL_move2(3)
+                                BoxL_move2(2)
+                                time.sleep(0.5)
                         else:
                             print("左移")
                             BoxL_move2(1)
